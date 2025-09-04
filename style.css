@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Almendra+SC&family=Anton&family=Comic+Relief:wght@400;700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+
+
+
+
+body{
+    background-color: black;
+    
+   
+}
+
+
+.title-div{
+    display: flex;
+    font-family: 'Almendra SC';   
+    background-color: darkblue;
+    color:white;
+    justify-content:center;
+    align-items: center;
+
+}
+
+
+.nothing-here{
+    color:white;
+    z-index: 10;
+    top:80%;
+    bottom: 80vh;
+    text-align: center;
+    
+}
